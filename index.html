@@ -1,0 +1,3179 @@
+<!doctype html>
+<html lang="en" data-astro-cid-sckkx6r4>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content="Astro v5.16.11" />
+        <style>
+            .panel[data-astro-cid-3kibztnv] {
+                backdrop-filter: blur(6px);
+            }
+            .card[data-astro-cid-3kibztnv] {
+                perspective: 1000px;
+            }
+            .card-inner[data-astro-cid-3kibztnv] {
+                transition: transform 0.5s;
+                transform-style: preserve-3d;
+            }
+            .card[data-astro-cid-3kibztnv].flipped
+                .card-inner[data-astro-cid-3kibztnv] {
+                transform: rotateY(180deg);
+            }
+            .card-front[data-astro-cid-3kibztnv],
+            .card-back[data-astro-cid-3kibztnv] {
+                backface-visibility: hidden;
+            }
+            .card-back[data-astro-cid-3kibztnv] {
+                transform: rotateY(180deg);
+            }
+            .panel[data-astro-cid-rdzmyxnq],
+            .panel[data-astro-cid-qqzdqaii],
+            .panel[data-astro-cid-chg6lsnf],
+            .panel[data-astro-cid-pz2kkmlu],
+            .panel[data-astro-cid-kqyjm7n7] {
+                backdrop-filter: blur(6px);
+            } /*! tailwindcss v4.1.18 | MIT License | https://tailwindcss.com */
+            @layer properties {
+                @supports (
+                        ((-webkit-hyphens: none)) and
+                            (not (margin-trim: inline))
+                    )
+                    or
+                    (
+                        (-moz-orient: inline) and
+                            (not (color: rgb(from red r g b)))
+                    ) {
+                    *,
+                    :before,
+                    :after,
+                    ::backdrop {
+                        --tw-rotate-x: initial;
+                        --tw-rotate-y: initial;
+                        --tw-rotate-z: initial;
+                        --tw-skew-x: initial;
+                        --tw-skew-y: initial;
+                        --tw-space-y-reverse: 0;
+                        --tw-border-style: solid;
+                        --tw-gradient-position: initial;
+                        --tw-gradient-from: #0000;
+                        --tw-gradient-via: #0000;
+                        --tw-gradient-to: #0000;
+                        --tw-gradient-stops: initial;
+                        --tw-gradient-via-stops: initial;
+                        --tw-gradient-from-position: 0%;
+                        --tw-gradient-via-position: 50%;
+                        --tw-gradient-to-position: 100%;
+                        --tw-font-weight: initial;
+                        --tw-tracking: initial;
+                        --tw-shadow: 0 0 #0000;
+                        --tw-shadow-color: initial;
+                        --tw-shadow-alpha: 100%;
+                        --tw-inset-shadow: 0 0 #0000;
+                        --tw-inset-shadow-color: initial;
+                        --tw-inset-shadow-alpha: 100%;
+                        --tw-ring-color: initial;
+                        --tw-ring-shadow: 0 0 #0000;
+                        --tw-inset-ring-color: initial;
+                        --tw-inset-ring-shadow: 0 0 #0000;
+                        --tw-ring-inset: initial;
+                        --tw-ring-offset-width: 0px;
+                        --tw-ring-offset-color: #fff;
+                        --tw-ring-offset-shadow: 0 0 #0000;
+                        --tw-backdrop-blur: initial;
+                        --tw-backdrop-brightness: initial;
+                        --tw-backdrop-contrast: initial;
+                        --tw-backdrop-grayscale: initial;
+                        --tw-backdrop-hue-rotate: initial;
+                        --tw-backdrop-invert: initial;
+                        --tw-backdrop-opacity: initial;
+                        --tw-backdrop-saturate: initial;
+                        --tw-backdrop-sepia: initial;
+                    }
+                }
+            }
+            @layer theme {
+                :root,
+                :host {
+                    --font-sans:
+                        ui-sans-serif, system-ui, sans-serif,
+                        "Apple Color Emoji", "Segoe UI Emoji",
+                        "Segoe UI Symbol", "Noto Color Emoji";
+                    --font-mono:
+                        ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+                        "Liberation Mono", "Courier New", monospace;
+                    --color-green-600: oklch(62.7% 0.194 149.214);
+                    --color-emerald-600: oklch(59.6% 0.145 163.225);
+                    --color-blue-50: oklch(97% 0.014 254.604);
+                    --color-blue-100: oklch(93.2% 0.032 255.585);
+                    --color-blue-600: oklch(54.6% 0.245 262.881);
+                    --color-blue-700: oklch(48.8% 0.243 264.376);
+                    --color-indigo-100: oklch(93% 0.034 272.788);
+                    --color-indigo-200: oklch(87% 0.065 274.039);
+                    --color-violet-50: oklch(96.9% 0.016 293.756);
+                    --color-pink-50: oklch(97.1% 0.014 343.198);
+                    --color-rose-600: oklch(58.6% 0.253 17.585);
+                    --color-slate-50: oklch(98.4% 0.003 247.858);
+                    --color-slate-300: oklch(86.9% 0.022 252.894);
+                    --color-slate-500: oklch(55.4% 0.046 257.417);
+                    --color-slate-600: oklch(44.6% 0.043 257.281);
+                    --color-slate-700: oklch(37.2% 0.044 257.287);
+                    --color-slate-800: oklch(27.9% 0.041 260.031);
+                    --color-slate-900: oklch(20.8% 0.042 265.755);
+                    --color-white: #fff;
+                    --spacing: 0.25rem;
+                    --container-6xl: 72rem;
+                    --text-xs: 0.75rem;
+                    --text-xs--line-height: calc(1/0.75);
+                    --text-sm: 0.875rem;
+                    --text-sm--line-height: calc(1.25/0.875);
+                    --text-xl: 1.25rem;
+                    --text-xl--line-height: calc(1.75/1.25);
+                    --text-4xl: 2.25rem;
+                    --text-4xl--line-height: calc(2.5/2.25);
+                    --font-weight-medium: 500;
+                    --font-weight-semibold: 600;
+                    --font-weight-extrabold: 800;
+                    --tracking-tight: -0.025em;
+                    --radius-lg: 0.5rem;
+                    --radius-xl: 0.75rem;
+                    --radius-2xl: 1rem;
+                    --default-transition-duration: 0.15s;
+                    --default-transition-timing-function: cubic-bezier(
+                        0.4,
+                        0,
+                        0.2,
+                        1
+                    );
+                    --default-font-family: var(--font-sans);
+                    --default-mono-font-family: var(--font-mono);
+                }
+            }
+            @layer base {
+                *,
+                :after,
+                :before,
+                ::backdrop {
+                    box-sizing: border-box;
+                    border: 0 solid;
+                    margin: 0;
+                    padding: 0;
+                }
+                ::file-selector-button {
+                    box-sizing: border-box;
+                    border: 0 solid;
+                    margin: 0;
+                    padding: 0;
+                }
+                html,
+                :host {
+                    -webkit-text-size-adjust: 100%;
+                    tab-size: 4;
+                    line-height: 1.5;
+                    font-family: var(
+                        --default-font-family,
+                        ui-sans-serif,
+                        system-ui,
+                        sans-serif,
+                        "Apple Color Emoji",
+                        "Segoe UI Emoji",
+                        "Segoe UI Symbol",
+                        "Noto Color Emoji"
+                    );
+                    font-feature-settings: var(
+                        --default-font-feature-settings,
+                        normal
+                    );
+                    font-variation-settings: var(
+                        --default-font-variation-settings,
+                        normal
+                    );
+                    -webkit-tap-highlight-color: transparent;
+                }
+                hr {
+                    height: 0;
+                    color: inherit;
+                    border-top-width: 1px;
+                }
+                abbr:where([title]) {
+                    -webkit-text-decoration: underline dotted;
+                    text-decoration: underline dotted;
+                }
+                h1,
+                h2,
+                h3,
+                h4,
+                h5,
+                h6 {
+                    font-size: inherit;
+                    font-weight: inherit;
+                }
+                a {
+                    color: inherit;
+                    -webkit-text-decoration: inherit;
+                    text-decoration: inherit;
+                }
+                b,
+                strong {
+                    font-weight: bolder;
+                }
+                code,
+                kbd,
+                samp,
+                pre {
+                    font-family: var(
+                        --default-mono-font-family,
+                        ui-monospace,
+                        SFMono-Regular,
+                        Menlo,
+                        Monaco,
+                        Consolas,
+                        "Liberation Mono",
+                        "Courier New",
+                        monospace
+                    );
+                    font-feature-settings: var(
+                        --default-mono-font-feature-settings,
+                        normal
+                    );
+                    font-variation-settings: var(
+                        --default-mono-font-variation-settings,
+                        normal
+                    );
+                    font-size: 1em;
+                }
+                small {
+                    font-size: 80%;
+                }
+                sub,
+                sup {
+                    vertical-align: baseline;
+                    font-size: 75%;
+                    line-height: 0;
+                    position: relative;
+                }
+                sub {
+                    bottom: -0.25em;
+                }
+                sup {
+                    top: -0.5em;
+                }
+                table {
+                    text-indent: 0;
+                    border-color: inherit;
+                    border-collapse: collapse;
+                }
+                :-moz-focusring {
+                    outline: auto;
+                }
+                progress {
+                    vertical-align: baseline;
+                }
+                summary {
+                    display: list-item;
+                }
+                ol,
+                ul,
+                menu {
+                    list-style: none;
+                }
+                img,
+                svg,
+                video,
+                canvas,
+                audio,
+                iframe,
+                embed,
+                object {
+                    vertical-align: middle;
+                    display: block;
+                }
+                img,
+                video {
+                    max-width: 100%;
+                    height: auto;
+                }
+                button,
+                input,
+                select,
+                optgroup,
+                textarea {
+                    font: inherit;
+                    font-feature-settings: inherit;
+                    font-variation-settings: inherit;
+                    letter-spacing: inherit;
+                    color: inherit;
+                    opacity: 1;
+                    background-color: #0000;
+                    border-radius: 0;
+                }
+                ::file-selector-button {
+                    font: inherit;
+                    font-feature-settings: inherit;
+                    font-variation-settings: inherit;
+                    letter-spacing: inherit;
+                    color: inherit;
+                    opacity: 1;
+                    background-color: #0000;
+                    border-radius: 0;
+                }
+                :where(select:is([multiple], [size])) optgroup {
+                    font-weight: bolder;
+                }
+                :where(select:is([multiple], [size])) optgroup option {
+                    padding-inline-start: 20px;
+                }
+                ::file-selector-button {
+                    margin-inline-end: 4px;
+                }
+                ::placeholder {
+                    opacity: 1;
+                }
+                @supports (not ((-webkit-appearance: -apple-pay-button))) or
+                    (contain-intrinsic-size: 1px) {
+                    ::placeholder {
+                        color: currentColor;
+                    }
+                    @supports (color: color-mix(in lab, red, red)) {
+                        ::placeholder {
+                            color: color-mix(
+                                in oklab,
+                                currentcolor 50%,
+                                transparent
+                            );
+                        }
+                    }
+                }
+                textarea {
+                    resize: vertical;
+                }
+                ::-webkit-search-decoration {
+                    -webkit-appearance: none;
+                }
+                ::-webkit-date-and-time-value {
+                    min-height: 1lh;
+                    text-align: inherit;
+                }
+                ::-webkit-datetime-edit {
+                    display: inline-flex;
+                }
+                ::-webkit-datetime-edit-fields-wrapper {
+                    padding: 0;
+                }
+                ::-webkit-datetime-edit {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-year-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-month-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-day-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-hour-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-minute-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-second-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-millisecond-field {
+                    padding-block: 0;
+                }
+                ::-webkit-datetime-edit-meridiem-field {
+                    padding-block: 0;
+                }
+                ::-webkit-calendar-picker-indicator {
+                    line-height: 1;
+                }
+                :-moz-ui-invalid {
+                    box-shadow: none;
+                }
+                button,
+                input:where([type="button"], [type="reset"], [type="submit"]) {
+                    appearance: button;
+                }
+                ::file-selector-button {
+                    appearance: button;
+                }
+                ::-webkit-inner-spin-button {
+                    height: auto;
+                }
+                ::-webkit-outer-spin-button {
+                    height: auto;
+                }
+                [hidden]:where(:not([hidden="until-found"])) {
+                    display: none !important;
+                }
+            }
+            @layer components;
+            @layer utilities {
+                .visible {
+                    visibility: visible;
+                }
+                .fixed {
+                    position: fixed;
+                }
+                .relative {
+                    position: relative;
+                }
+                .sticky {
+                    position: sticky;
+                }
+                .mx-auto {
+                    margin-inline: auto;
+                }
+                .mt-0\.5 {
+                    margin-top: calc(var(--spacing) * 0.5);
+                }
+                .mt-2 {
+                    margin-top: calc(var(--spacing) * 2);
+                }
+                .mt-3 {
+                    margin-top: calc(var(--spacing) * 3);
+                }
+                .mt-6 {
+                    margin-top: calc(var(--spacing) * 6);
+                }
+                .mb-2 {
+                    margin-bottom: calc(var(--spacing) * 2);
+                }
+                .mb-4 {
+                    margin-bottom: calc(var(--spacing) * 4);
+                }
+                .mb-6 {
+                    margin-bottom: calc(var(--spacing) * 6);
+                }
+                .flex {
+                    display: flex;
+                }
+                .grid {
+                    display: grid;
+                }
+                .hidden {
+                    display: none;
+                }
+                .table {
+                    display: table;
+                }
+                .h-5 {
+                    height: calc(var(--spacing) * 5);
+                }
+                .h-6 {
+                    height: calc(var(--spacing) * 6);
+                }
+                .min-h-screen {
+                    min-height: 100vh;
+                }
+                .w-5 {
+                    width: calc(var(--spacing) * 5);
+                }
+                .w-6 {
+                    width: calc(var(--spacing) * 6);
+                }
+                .max-w-6xl {
+                    max-width: var(--container-6xl);
+                }
+                .flex-1 {
+                    flex: 1;
+                }
+                .shrink-0 {
+                    flex-shrink: 0;
+                }
+                .grow {
+                    flex-grow: 1;
+                }
+                .transform {
+                    transform: var(--tw-rotate-x,) var(--tw-rotate-y,)
+                        var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+                }
+                .cursor-pointer {
+                    cursor: pointer;
+                }
+                .flex-wrap {
+                    flex-wrap: wrap;
+                }
+                .items-center {
+                    align-items: center;
+                }
+                .justify-center {
+                    justify-content: center;
+                }
+                .gap-2 {
+                    gap: calc(var(--spacing) * 2);
+                }
+                .gap-3 {
+                    gap: calc(var(--spacing) * 3);
+                }
+                .gap-4 {
+                    gap: calc(var(--spacing) * 4);
+                }
+                :where(.space-y-2 > :not(:last-child)) {
+                    --tw-space-y-reverse: 0;
+                    margin-block-start: calc(
+                        calc(var(--spacing) * 2) * var(--tw-space-y-reverse)
+                    );
+                    margin-block-end: calc(
+                        calc(var(--spacing) * 2) *
+                            calc(1 - var(--tw-space-y-reverse))
+                    );
+                }
+                :where(.space-y-3 > :not(:last-child)) {
+                    --tw-space-y-reverse: 0;
+                    margin-block-start: calc(
+                        calc(var(--spacing) * 3) * var(--tw-space-y-reverse)
+                    );
+                    margin-block-end: calc(
+                        calc(var(--spacing) * 3) *
+                            calc(1 - var(--tw-space-y-reverse))
+                    );
+                }
+                :where(.space-y-6 > :not(:last-child)) {
+                    --tw-space-y-reverse: 0;
+                    margin-block-start: calc(
+                        calc(var(--spacing) * 6) * var(--tw-space-y-reverse)
+                    );
+                    margin-block-end: calc(
+                        calc(var(--spacing) * 6) *
+                            calc(1 - var(--tw-space-y-reverse))
+                    );
+                }
+                .rounded-2xl {
+                    border-radius: var(--radius-2xl);
+                }
+                .rounded-full {
+                    border-radius: 3.40282e38px;
+                }
+                .rounded-lg {
+                    border-radius: var(--radius-lg);
+                }
+                .rounded-xl {
+                    border-radius: var(--radius-xl);
+                }
+                .border-l-2 {
+                    border-left-style: var(--tw-border-style);
+                    border-left-width: 2px;
+                }
+                .border-slate-300 {
+                    border-color: var(--color-slate-300);
+                }
+                .bg-blue-100 {
+                    background-color: var(--color-blue-100);
+                }
+                .bg-indigo-100 {
+                    background-color: var(--color-indigo-100);
+                }
+                .bg-indigo-200 {
+                    background-color: var(--color-indigo-200);
+                }
+                .bg-white {
+                    background-color: var(--color-white);
+                }
+                .bg-white\/60 {
+                    background-color: #fff9;
+                }
+                @supports (color: color-mix(in lab, red, red)) {
+                    .bg-white\/60 {
+                        background-color: color-mix(
+                            in oklab,
+                            var(--color-white) 60%,
+                            transparent
+                        );
+                    }
+                }
+                .bg-linear-to-b {
+                    --tw-gradient-position: to bottom;
+                }
+                @supports (
+                    background-image: linear-gradient(in lab, red, red)
+                ) {
+                    .bg-linear-to-b {
+                        --tw-gradient-position: to bottom in oklab;
+                    }
+                }
+                .bg-linear-to-b {
+                    background-image: linear-gradient(var(--tw-gradient-stops));
+                }
+                .from-pink-50 {
+                    --tw-gradient-from: var(--color-pink-50);
+                    --tw-gradient-stops: var(
+                        --tw-gradient-via-stops,
+                        var(--tw-gradient-position),
+                        var(--tw-gradient-from) var(--tw-gradient-from-position),
+                        var(--tw-gradient-to) var(--tw-gradient-to-position)
+                    );
+                }
+                .via-violet-50 {
+                    --tw-gradient-via: var(--color-violet-50);
+                    --tw-gradient-via-stops:
+                        var(--tw-gradient-position),
+                        var(--tw-gradient-from) var(--tw-gradient-from-position),
+                        var(--tw-gradient-via) var(--tw-gradient-via-position),
+                        var(--tw-gradient-to) var(--tw-gradient-to-position);
+                    --tw-gradient-stops: var(--tw-gradient-via-stops);
+                }
+                .to-blue-50 {
+                    --tw-gradient-to: var(--color-blue-50);
+                    --tw-gradient-stops: var(
+                        --tw-gradient-via-stops,
+                        var(--tw-gradient-position),
+                        var(--tw-gradient-from) var(--tw-gradient-from-position),
+                        var(--tw-gradient-to) var(--tw-gradient-to-position)
+                    );
+                }
+                .p-1 {
+                    padding: calc(var(--spacing) * 1);
+                }
+                .p-2 {
+                    padding: calc(var(--spacing) * 2);
+                }
+                .p-4 {
+                    padding: calc(var(--spacing) * 4);
+                }
+                .p-6 {
+                    padding: calc(var(--spacing) * 6);
+                }
+                .px-4 {
+                    padding-inline: calc(var(--spacing) * 4);
+                }
+                .py-2 {
+                    padding-block: calc(var(--spacing) * 2);
+                }
+                .pl-6 {
+                    padding-left: calc(var(--spacing) * 6);
+                }
+                .text-4xl {
+                    font-size: var(--text-4xl);
+                    line-height: var(
+                        --tw-leading,
+                        var(--text-4xl--line-height)
+                    );
+                }
+                .text-sm {
+                    font-size: var(--text-sm);
+                    line-height: var(--tw-leading, var(--text-sm--line-height));
+                }
+                .text-xl {
+                    font-size: var(--text-xl);
+                    line-height: var(--tw-leading, var(--text-xl--line-height));
+                }
+                .text-xs {
+                    font-size: var(--text-xs);
+                    line-height: var(--tw-leading, var(--text-xs--line-height));
+                }
+                .font-extrabold {
+                    --tw-font-weight: var(--font-weight-extrabold);
+                    font-weight: var(--font-weight-extrabold);
+                }
+                .font-medium {
+                    --tw-font-weight: var(--font-weight-medium);
+                    font-weight: var(--font-weight-medium);
+                }
+                .font-semibold {
+                    --tw-font-weight: var(--font-weight-semibold);
+                    font-weight: var(--font-weight-semibold);
+                }
+                .tracking-tight {
+                    --tw-tracking: var(--tracking-tight);
+                    letter-spacing: var(--tracking-tight);
+                }
+                .text-blue-600 {
+                    color: var(--color-blue-600);
+                }
+                .text-blue-700 {
+                    color: var(--color-blue-700);
+                }
+                .text-emerald-600 {
+                    color: var(--color-emerald-600);
+                }
+                .text-green-600 {
+                    color: var(--color-green-600);
+                }
+                .text-rose-600 {
+                    color: var(--color-rose-600);
+                }
+                .text-slate-500 {
+                    color: var(--color-slate-500);
+                }
+                .text-slate-600 {
+                    color: var(--color-slate-600);
+                }
+                .text-slate-700 {
+                    color: var(--color-slate-700);
+                }
+                .text-slate-800 {
+                    color: var(--color-slate-800);
+                }
+                .text-slate-900 {
+                    color: var(--color-slate-900);
+                }
+                .shadow-md {
+                    --tw-shadow:
+                        0 4px 6px -1px var(--tw-shadow-color, #0000001a),
+                        0 2px 4px -2px var(--tw-shadow-color, #0000001a);
+                    box-shadow:
+                        var(--tw-inset-shadow), var(--tw-inset-ring-shadow),
+                        var(--tw-ring-offset-shadow), var(--tw-ring-shadow),
+                        var(--tw-shadow);
+                }
+                .shadow-sm {
+                    --tw-shadow:
+                        0 1px 3px 0 var(--tw-shadow-color, #0000001a),
+                        0 1px 2px -1px var(--tw-shadow-color, #0000001a);
+                    box-shadow:
+                        var(--tw-inset-shadow), var(--tw-inset-ring-shadow),
+                        var(--tw-ring-offset-shadow), var(--tw-ring-shadow),
+                        var(--tw-shadow);
+                }
+                .backdrop-filter {
+                    -webkit-backdrop-filter: var(--tw-backdrop-blur,)
+                        var(--tw-backdrop-brightness,)
+                        var(--tw-backdrop-contrast,)
+                        var(--tw-backdrop-grayscale,)
+                        var(--tw-backdrop-hue-rotate,)
+                        var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,)
+                        var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+                    backdrop-filter: var(--tw-backdrop-blur,)
+                        var(--tw-backdrop-brightness,)
+                        var(--tw-backdrop-contrast,)
+                        var(--tw-backdrop-grayscale,)
+                        var(--tw-backdrop-hue-rotate,)
+                        var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,)
+                        var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+                }
+                .transition {
+                    transition-property:
+                        color,
+                        background-color,
+                        border-color,
+                        outline-color,
+                        text-decoration-color,
+                        fill,
+                        stroke,
+                        --tw-gradient-from,
+                        --tw-gradient-via,
+                        --tw-gradient-to,
+                        opacity,
+                        box-shadow,
+                        transform,
+                        translate,
+                        scale,
+                        rotate,
+                        filter,
+                        -webkit-backdrop-filter,
+                        backdrop-filter,
+                        display,
+                        content-visibility,
+                        overlay,
+                        pointer-events;
+                    transition-timing-function: var(
+                        --tw-ease,
+                        var(--default-transition-timing-function)
+                    );
+                    transition-duration: var(
+                        --tw-duration,
+                        var(--default-transition-duration)
+                    );
+                }
+                @media (hover: hover) {
+                    .hover\:bg-slate-50:hover {
+                        background-color: var(--color-slate-50);
+                    }
+                }
+                @media (min-width: 40rem) {
+                    .sm\:grid-cols-2 {
+                        grid-template-columns: repeat(2, minmax(0, 1fr));
+                    }
+                }
+                @media (min-width: 64rem) {
+                    .lg\:grid-cols-3 {
+                        grid-template-columns: repeat(3, minmax(0, 1fr));
+                    }
+                }
+            }
+            @property --tw-rotate-x {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-rotate-y {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-rotate-z {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-skew-x {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-skew-y {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-space-y-reverse {
+                syntax: "*";
+                inherits: false;
+                initial-value: 0;
+            }
+            @property --tw-border-style {
+                syntax: "*";
+                inherits: false;
+                initial-value: solid;
+            }
+            @property --tw-gradient-position {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-gradient-from {
+                syntax: "<color>";
+                inherits: false;
+                initial-value: #0000;
+            }
+            @property --tw-gradient-via {
+                syntax: "<color>";
+                inherits: false;
+                initial-value: #0000;
+            }
+            @property --tw-gradient-to {
+                syntax: "<color>";
+                inherits: false;
+                initial-value: #0000;
+            }
+            @property --tw-gradient-stops {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-gradient-via-stops {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-gradient-from-position {
+                syntax: "<length-percentage>";
+                inherits: false;
+                initial-value: 0%;
+            }
+            @property --tw-gradient-via-position {
+                syntax: "<length-percentage>";
+                inherits: false;
+                initial-value: 50%;
+            }
+            @property --tw-gradient-to-position {
+                syntax: "<length-percentage>";
+                inherits: false;
+                initial-value: 100%;
+            }
+            @property --tw-font-weight {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-tracking {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-shadow {
+                syntax: "*";
+                inherits: false;
+                initial-value: 0 0 #0000;
+            }
+            @property --tw-shadow-color {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-shadow-alpha {
+                syntax: "<percentage>";
+                inherits: false;
+                initial-value: 100%;
+            }
+            @property --tw-inset-shadow {
+                syntax: "*";
+                inherits: false;
+                initial-value: 0 0 #0000;
+            }
+            @property --tw-inset-shadow-color {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-inset-shadow-alpha {
+                syntax: "<percentage>";
+                inherits: false;
+                initial-value: 100%;
+            }
+            @property --tw-ring-color {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-ring-shadow {
+                syntax: "*";
+                inherits: false;
+                initial-value: 0 0 #0000;
+            }
+            @property --tw-inset-ring-color {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-inset-ring-shadow {
+                syntax: "*";
+                inherits: false;
+                initial-value: 0 0 #0000;
+            }
+            @property --tw-ring-inset {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-ring-offset-width {
+                syntax: "<length>";
+                inherits: false;
+                initial-value: 0;
+            }
+            @property --tw-ring-offset-color {
+                syntax: "*";
+                inherits: false;
+                initial-value: #fff;
+            }
+            @property --tw-ring-offset-shadow {
+                syntax: "*";
+                inherits: false;
+                initial-value: 0 0 #0000;
+            }
+            @property --tw-backdrop-blur {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-brightness {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-contrast {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-grayscale {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-hue-rotate {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-invert {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-opacity {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-saturate {
+                syntax: "*";
+                inherits: false;
+            }
+            @property --tw-backdrop-sepia {
+                syntax: "*";
+                inherits: false;
+            }
+            html,
+            body {
+                margin: 0;
+                width: 100%;
+                height: 100%;
+            }
+        </style>
+    </head>
+    <body data-astro-cid-sckkx6r4>
+        <div
+            class="min-h-screen p-6 bg-linear-to-b from-pink-50 via-violet-50 to-blue-50 text-slate-900"
+        >
+            <div class="max-w-6xl mx-auto">
+                <header class="mb-6">
+                    <h1 class="text-4xl font-extrabold tracking-tight">
+                        Marie
+                    </h1>
+                </header>
+                <nav class="mb-6">
+                    <div
+                        class="flex flex-wrap gap-2 bg-white/60 rounded-xl p-1 shadow-sm"
+                    >
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg bg-indigo-100"
+                            data-tab="objectives"
+                        >
+                            Objectives
+                        </button>
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg"
+                            data-tab="notes"
+                        >
+                            Notes
+                        </button>
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg"
+                            data-tab="relationships"
+                        >
+                            Concepts
+                        </button>
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg"
+                            data-tab="misconceptions"
+                        >
+                            Misconceptions
+                        </button>
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg"
+                            data-tab="flashcards"
+                        >
+                            Flashcards
+                        </button>
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg"
+                            data-tab="practice"
+                        >
+                            Practice
+                        </button>
+                        <button
+                            class="tab-btn px-4 py-2 rounded-lg"
+                            data-tab="exam"
+                        >
+                            Exam
+                        </button>
+                    </div>
+                </nav>
+                <main>
+                    <section
+                        id="objectives"
+                        class="panel hidden bg-white/60 rounded-2xl p-6 shadow-md mt-6"
+                        data-astro-cid-chg6lsnf
+                    >
+                        <h2
+                            class="text-xl font-semibold mb-4"
+                            data-astro-cid-chg6lsnf
+                        >
+                            Learning Objectives
+                        </h2>
+                        <div class="space-y-3" data-astro-cid-chg6lsnf>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-chg6lsnf
+                            >
+                                <div class="flex gap-3" data-astro-cid-chg6lsnf>
+                                    <span
+                                        class="text-green-600 shrink-0 mt-0.5"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        <svg
+                                            class="w-5 h-5"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                            data-astro-cid-chg6lsnf
+                                        >
+                                            <path
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                                                data-astro-cid-chg6lsnf
+                                            ></path>
+                                        </svg>
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        Explain what financial independence is
+                                        and what it enables in terms of life
+                                        choices.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-chg6lsnf
+                            >
+                                <div class="flex gap-3" data-astro-cid-chg6lsnf>
+                                    <span
+                                        class="text-green-600 shrink-0 mt-0.5"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        <svg
+                                            class="w-5 h-5"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                            data-astro-cid-chg6lsnf
+                                        >
+                                            <path
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                                                data-astro-cid-chg6lsnf
+                                            ></path>
+                                        </svg>
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        Apply the principles of saving,
+                                        investing, and compounding to a
+                                        long-term financial plan.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-chg6lsnf
+                            >
+                                <div class="flex gap-3" data-astro-cid-chg6lsnf>
+                                    <span
+                                        class="text-green-600 shrink-0 mt-0.5"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        <svg
+                                            class="w-5 h-5"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                            data-astro-cid-chg6lsnf
+                                        >
+                                            <path
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                                                data-astro-cid-chg6lsnf
+                                            ></path>
+                                        </svg>
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        Differentiate between productive
+                                        financial behaviors and common
+                                        psychological traps.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-chg6lsnf
+                            >
+                                <div class="flex gap-3" data-astro-cid-chg6lsnf>
+                                    <span
+                                        class="text-green-600 shrink-0 mt-0.5"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        <svg
+                                            class="w-5 h-5"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                            data-astro-cid-chg6lsnf
+                                        >
+                                            <path
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                                                data-astro-cid-chg6lsnf
+                                            ></path>
+                                        </svg>
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        Evaluate investment decisions based on
+                                        after-tax purchasing power rather than
+                                        nominal returns.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-chg6lsnf
+                            >
+                                <div class="flex gap-3" data-astro-cid-chg6lsnf>
+                                    <span
+                                        class="text-green-600 shrink-0 mt-0.5"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        <svg
+                                            class="w-5 h-5"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                            data-astro-cid-chg6lsnf
+                                        >
+                                            <path
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                                                data-astro-cid-chg6lsnf
+                                            ></path>
+                                        </svg>
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-chg6lsnf
+                                    >
+                                        Justify the role of diversification,
+                                        measurement, and humility in protecting
+                                        accumulated wealth.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section
+                        id="notes"
+                        class="panel hidden bg-white/60 rounded-2xl p-6 shadow-md mt-6"
+                        data-astro-cid-rdzmyxnq
+                    >
+                        <h2
+                            class="text-xl font-semibold mb-4"
+                            data-astro-cid-rdzmyxnq
+                        >
+                            Knowledge Notes
+                        </h2>
+                        <div class="space-y-3" data-astro-cid-rdzmyxnq>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Meaning of Financial Independence
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Financial independence is a state of
+                                    self-sufficiency where income-producing
+                                    assets cover living needs without reliance
+                                    on employment.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Time and Work Freedom
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    The core benefit of financial independence
+                                    is control over time and the freedom to
+                                    pursue fulfilling work rather than
+                                    obligatory work.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    The Path to Financial Independence
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Most paths rely on starting as early as
+                                    possible, saving a significant portion of
+                                    income, and investing responsibly over long
+                                    periods.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Compounding and Early Action
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Starting early maximizes compounding, but
+                                    starting now is always better than delaying
+                                    further.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Financial Autopilot Systems
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Automated systems that control spending,
+                                    saving, and investing reduce reliance on
+                                    willpower and improve consistency.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Income, Leverage, and Investing
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Multiple income streams and leveraged
+                                    efforts, such as business ownership or
+                                    investing in businesses, increase resilience
+                                    and scalability.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Frugality and Spending Discipline
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Frugality emphasizes value and intentional
+                                    spending, helping keep expenses modest
+                                    relative to income.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Psychological Forces on Spending
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Lifestyle creep, the hedonic treadmill, and
+                                    mimetic desire all push spending upward
+                                    unless consciously resisted.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Investing and Purchasing Power
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Effective investing focuses on growing real,
+                                    after-tax purchasing power rather than
+                                    nominal account balances.
+                                </p>
+                            </details>
+                            <details
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-rdzmyxnq
+                            >
+                                <summary
+                                    class="font-medium cursor-pointer"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Risk, Humility, and Measurement
+                                </summary>
+                                <p
+                                    class="mt-2 text-sm text-slate-700"
+                                    data-astro-cid-rdzmyxnq
+                                >
+                                    Diversification, regular progress reviews,
+                                    awareness of luck, and humility help protect
+                                    wealth once it is built.
+                                </p>
+                            </details>
+                        </div>
+                    </section>
+                    <section
+                        id="relationships"
+                        class="panel hidden bg-white/60 rounded-2xl p-6 shadow-md mt-6"
+                        data-astro-cid-qqzdqaii
+                    >
+                        <h2
+                            class="text-xl font-semibold mb-4"
+                            data-astro-cid-qqzdqaii
+                        >
+                            Concept Relationships
+                        </h2>
+                        <div class="space-y-3" data-astro-cid-qqzdqaii>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Starting Early
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        enables
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Compounding</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Saving Diligently
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        requires
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Investing</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Financial Autopilot
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        enables
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Consistency</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Frugality
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        causes
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >High Savings Rate</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Lifestyle Creep
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        causes
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Reduced Investable Capital</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Hedonic Treadmill
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        causes
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Persistent Consumption</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Mimetic Desire
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        causes
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Increased Spending</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Investing
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        enables
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Purchasing Power Growth</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Diversification
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        enables
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Downside Protection</span
+                                    >
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-qqzdqaii
+                            >
+                                <div
+                                    class="flex items-center gap-2 text-sm"
+                                    data-astro-cid-qqzdqaii
+                                >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        Survivorship Bias
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="text-blue-600 font-medium"
+                                        data-astro-cid-qqzdqaii
+                                    >
+                                        causes
+                                    </span>
+                                    <span
+                                        class="text-slate-500"
+                                        data-astro-cid-qqzdqaii
+                                        >→</span
+                                    >
+                                    <span
+                                        class="font-medium text-slate-800"
+                                        data-astro-cid-qqzdqaii
+                                        >Poor Decision Making</span
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section
+                        id="misconceptions"
+                        class="panel hidden bg-white/60 rounded-2xl p-6 shadow-md mt-6"
+                        data-astro-cid-pz2kkmlu
+                    >
+                        <h2
+                            class="text-xl font-semibold mb-4"
+                            data-astro-cid-pz2kkmlu
+                        >
+                            Common Misconceptions
+                        </h2>
+                        <div class="space-y-3" data-astro-cid-pz2kkmlu>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-pz2kkmlu
+                            >
+                                <p
+                                    class="font-medium text-slate-800 mb-2"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    ❌ Financial independence means never
+                                    working again.
+                                </p>
+                                <div
+                                    class="pl-6 border-l-2 border-slate-300"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    <p
+                                        class="text-sm text-slate-700"
+                                        data-astro-cid-pz2kkmlu
+                                    >
+                                        <span
+                                            class="font-medium"
+                                            data-astro-cid-pz2kkmlu
+                                            >✓ Clarification:</span
+                                        >
+                                        Financial independence provides the
+                                        freedom to choose work, not the
+                                        obligation to stop working.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-pz2kkmlu
+                            >
+                                <p
+                                    class="font-medium text-slate-800 mb-2"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    ❌ High income alone guarantees financial
+                                    independence.
+                                </p>
+                                <div
+                                    class="pl-6 border-l-2 border-slate-300"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    <p
+                                        class="text-sm text-slate-700"
+                                        data-astro-cid-pz2kkmlu
+                                    >
+                                        <span
+                                            class="font-medium"
+                                            data-astro-cid-pz2kkmlu
+                                            >✓ Clarification:</span
+                                        >
+                                        Without saving and investing, even high
+                                        income does not lead to lasting
+                                        independence.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-pz2kkmlu
+                            >
+                                <p
+                                    class="font-medium text-slate-800 mb-2"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    ❌ Frugality is the same as being cheap.
+                                </p>
+                                <div
+                                    class="pl-6 border-l-2 border-slate-300"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    <p
+                                        class="text-sm text-slate-700"
+                                        data-astro-cid-pz2kkmlu
+                                    >
+                                        <span
+                                            class="font-medium"
+                                            data-astro-cid-pz2kkmlu
+                                            >✓ Clarification:</span
+                                        >
+                                        Frugality focuses on value and
+                                        intentional spending, while cheapness
+                                        avoids spending regardless of value.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-pz2kkmlu
+                            >
+                                <p
+                                    class="font-medium text-slate-800 mb-2"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    ❌ Saving money is always worse than earning
+                                    more.
+                                </p>
+                                <div
+                                    class="pl-6 border-l-2 border-slate-300"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    <p
+                                        class="text-sm text-slate-700"
+                                        data-astro-cid-pz2kkmlu
+                                    >
+                                        <span
+                                            class="font-medium"
+                                            data-astro-cid-pz2kkmlu
+                                            >✓ Clarification:</span
+                                        >
+                                        Because of taxes, a dollar saved can be
+                                        worth more than a dollar earned.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-pz2kkmlu
+                            >
+                                <p
+                                    class="font-medium text-slate-800 mb-2"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    ❌ Nominal investment returns are what
+                                    matter most.
+                                </p>
+                                <div
+                                    class="pl-6 border-l-2 border-slate-300"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    <p
+                                        class="text-sm text-slate-700"
+                                        data-astro-cid-pz2kkmlu
+                                    >
+                                        <span
+                                            class="font-medium"
+                                            data-astro-cid-pz2kkmlu
+                                            >✓ Clarification:</span
+                                        >
+                                        Real after-tax purchasing power
+                                        determines actual financial progress.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-pz2kkmlu
+                            >
+                                <p
+                                    class="font-medium text-slate-800 mb-2"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    ❌ Successful investors succeed purely due
+                                    to skill.
+                                </p>
+                                <div
+                                    class="pl-6 border-l-2 border-slate-300"
+                                    data-astro-cid-pz2kkmlu
+                                >
+                                    <p
+                                        class="text-sm text-slate-700"
+                                        data-astro-cid-pz2kkmlu
+                                    >
+                                        <span
+                                            class="font-medium"
+                                            data-astro-cid-pz2kkmlu
+                                            >✓ Clarification:</span
+                                        >
+                                        Luck plays a significant role, making
+                                        humility and risk management essential.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section
+                        id="flashcards"
+                        class="panel hidden bg-white/60 rounded-2xl p-6 shadow-md mt-6"
+                        data-astro-cid-3kibztnv
+                    >
+                        <h2
+                            class="text-xl font-semibold mb-4"
+                            data-astro-cid-3kibztnv
+                        >
+                            Flashcards
+                        </h2>
+                        <div
+                            class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"
+                            data-astro-cid-3kibztnv
+                        >
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f1"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Define financial independence.
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Having sufficient income-producing
+                                        assets to live without needing a job.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f2"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What kind of freedom is central to
+                                        financial independence?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Freedom to choose how to spend one’s
+                                        time.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f3"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What three behaviors form the core path
+                                        to financial independence?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Starting early, saving diligently, and
+                                        investing responsibly.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f4"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Why does time matter so much in building
+                                        wealth?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Time allows compounding to work.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f5"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What is meant by financial
+                                        &#39;autopilot&#39;?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        A system of spending less than you earn
+                                        and investing the surplus consistently.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f6"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        How does frugality differ from
+                                        cheapness?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Frugality seeks value; cheapness avoids
+                                        spending regardless of value.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f7"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What is lifestyle creep?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Increasing spending as income rises.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f8"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What is the hedonic treadmill?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        The tendency for pleasure from purchases
+                                        to fade quickly.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f9"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What does mimetic desire describe?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Wanting things because others want or
+                                        have them.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f10"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What should investing ultimately grow?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        After-tax purchasing power.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f11"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Why is diversification important near
+                                        financial independence?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Because you only need to get rich once
+                                        and must protect against large losses.
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="card cursor-pointer"
+                                data-id="f12"
+                                data-astro-cid-3kibztnv
+                            >
+                                <div
+                                    class="card-inner bg-white rounded-xl p-4 shadow-sm"
+                                    data-astro-cid-3kibztnv
+                                >
+                                    <div
+                                        class="card-front"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        What is survivorship bias?
+                                    </div>
+                                    <div
+                                        class="card-back hidden"
+                                        data-astro-cid-3kibztnv
+                                    >
+                                        Focusing on visible successes while
+                                        ignoring unseen failures.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <script>
+                        (() => {
+                            document
+                                .querySelectorAll(".card")
+                                .forEach((card) => {
+                                    card.addEventListener("click", () => {
+                                        card.classList.toggle("flipped");
+                                        card.querySelector(
+                                            ".card-front",
+                                        )?.classList.toggle("hidden");
+                                        card.querySelector(
+                                            ".card-back",
+                                        )?.classList.toggle("hidden");
+                                    });
+                                });
+                        })();
+                    </script>
+                    <section
+                        id="practice"
+                        class="panel hidden bg-white/60 rounded-2xl p-6 shadow-md mt-6"
+                        data-astro-cid-kqyjm7n7
+                    >
+                        <h2
+                            class="text-xl font-semibold mb-4"
+                            data-astro-cid-kqyjm7n7
+                        >
+                            Practice Prompts
+                        </h2>
+                        <div class="space-y-3" data-astro-cid-kqyjm7n7>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-kqyjm7n7
+                            >
+                                <div class="flex gap-3" data-astro-cid-kqyjm7n7>
+                                    <span
+                                        class="shrink-0 w-6 h-6 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-sm font-semibold"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        1
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        Explain why financial independence is
+                                        more about time freedom than money
+                                        itself.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-kqyjm7n7
+                            >
+                                <div class="flex gap-3" data-astro-cid-kqyjm7n7>
+                                    <span
+                                        class="shrink-0 w-6 h-6 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-sm font-semibold"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        2
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        Describe how compounding changes the
+                                        importance of starting early versus
+                                        starting late.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-kqyjm7n7
+                            >
+                                <div class="flex gap-3" data-astro-cid-kqyjm7n7>
+                                    <span
+                                        class="shrink-0 w-6 h-6 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-sm font-semibold"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        3
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        Compare frugality and cheapness and
+                                        explain how each affects long-term
+                                        financial outcomes.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-kqyjm7n7
+                            >
+                                <div class="flex gap-3" data-astro-cid-kqyjm7n7>
+                                    <span
+                                        class="shrink-0 w-6 h-6 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-sm font-semibold"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        4
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        Explain how lifestyle creep and the
+                                        hedonic treadmill can work together to
+                                        delay financial independence.
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-astro-cid-kqyjm7n7
+                            >
+                                <div class="flex gap-3" data-astro-cid-kqyjm7n7>
+                                    <span
+                                        class="shrink-0 w-6 h-6 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-sm font-semibold"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        5
+                                    </span>
+                                    <p
+                                        class="text-sm text-slate-700 flex-1"
+                                        data-astro-cid-kqyjm7n7
+                                    >
+                                        Discuss why humility and diversification
+                                        are especially important once you
+                                        approach financial independence.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section
+                        id="exam"
+                        class="panel bg-white/60 rounded-2xl p-6 shadow-md"
+                    >
+                        <h2 class="text-xl font-semibold mb-4">Exam</h2>
+                        <form id="exam-form" class="space-y-6">
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q1"
+                                data-correct="[&#34;c&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    1. What best defines financial independence?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Focus on self-sufficiency and freedom
+                                    from mandatory employment.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q1"
+                                            value="a"
+                                        />
+                                        <span
+                                            >Having a high-paying job</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q1"
+                                            value="b"
+                                        />
+                                        <span
+                                            >Owning luxury assets</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q1"
+                                            value="c"
+                                        />
+                                        <span
+                                            >Having enough income-producing
+                                            assets to live without a job</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q1"
+                                            value="d"
+                                        />
+                                        <span
+                                            >Retiring as early as possible</span
+                                        >
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q2"
+                                data-correct="[&#34;a&#34;,&#34;c&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    2. Which ideas capture what financial
+                                    independence is truly about?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Think beyond money itself to what
+                                    money enables.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q2"
+                                            value="a"
+                                        />
+                                        <span
+                                            >Freedom to spend time
+                                            intentionally</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q2"
+                                            value="b"
+                                        />
+                                        <span>Never working again</span> </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q2"
+                                            value="c"
+                                        />
+                                        <span
+                                            >Freedom to pursue fulfilling
+                                            work</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q2"
+                                            value="d"
+                                        />
+                                        <span>Maximizing consumption</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q3"
+                                data-correct="[&#34;a&#34;,&#34;b&#34;,&#34;d&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    3. Which behaviors are core parts of the
+                                    typical path to financial independence?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Consider actions that compound over
+                                    long periods.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q3"
+                                            value="a"
+                                        />
+                                        <span
+                                            >Starting early or as soon as
+                                            possible</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q3"
+                                            value="b"
+                                        />
+                                        <span>Saving diligently</span> </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q3"
+                                            value="c"
+                                        />
+                                        <span
+                                            >Speculating aggressively</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q3"
+                                            value="d"
+                                        />
+                                        <span>Investing responsibly</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q4"
+                                data-correct="[&#34;b&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    4. Why is starting early (or starting now)
+                                    so important for financial independence?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Think about the role of time rather
+                                    than effort alone.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q4"
+                                            value="a"
+                                        />
+                                        <span
+                                            >It guarantees higher income</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q4"
+                                            value="b"
+                                        />
+                                        <span
+                                            >It maximizes the effects of
+                                            compounding</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q4"
+                                            value="c"
+                                        />
+                                        <span
+                                            >It reduces investment risk to
+                                            zero</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q4"
+                                            value="d"
+                                        />
+                                        <span
+                                            >It eliminates the need to save
+                                            much</span
+                                        >
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q5"
+                                data-correct="[&#34;b&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    5. What is meant by setting up an
+                                    &#39;autopilot&#39; system for financial
+                                    independence?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Focus on repeatable processes rather
+                                    than one-time decisions.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q5"
+                                            value="a"
+                                        />
+                                        <span>Relying on luck</span> </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q5"
+                                            value="b"
+                                        />
+                                        <span
+                                            >Spending less than you earn and
+                                            investing the difference</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q5"
+                                            value="c"
+                                        />
+                                        <span
+                                            >Frequently timing the market</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q5"
+                                            value="d"
+                                        />
+                                        <span>Eliminating all expenses</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q6"
+                                data-correct="[&#34;c&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    6. How does frugality differ from cheapness?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Consider the role of value and
+                                    generosity.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q6"
+                                            value="a"
+                                        />
+                                        <span
+                                            >Frugality avoids all spending</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q6"
+                                            value="b"
+                                        />
+                                        <span
+                                            >Cheapness focuses on value</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q6"
+                                            value="c"
+                                        />
+                                        <span
+                                            >Frugality seeks value rather than
+                                            minimizing spending at all
+                                            costs</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q6"
+                                            value="d"
+                                        />
+                                        <span>There is no difference</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q7"
+                                data-correct="[&#34;a&#34;,&#34;b&#34;,&#34;d&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    7. Which forces tend to push spending higher
+                                    over time?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Think about psychological and social
+                                    influences.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q7"
+                                            value="a"
+                                        />
+                                        <span>Lifestyle creep</span> </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q7"
+                                            value="b"
+                                        />
+                                        <span>Hedonic treadmill</span> </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q7"
+                                            value="c"
+                                        />
+                                        <span>Diversification</span> </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="checkbox"
+                                            name="q7"
+                                            value="d"
+                                        />
+                                        <span>Mimetic desire</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q8"
+                                data-correct="[&#34;b&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    8. Why is saving alone usually insufficient
+                                    for financial independence?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Consider inflation and growth limits.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q8"
+                                            value="a"
+                                        />
+                                        <span
+                                            >Savings accounts are too
+                                            complex</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q8"
+                                            value="b"
+                                        />
+                                        <span
+                                            >Savings cannot grow purchasing
+                                            power enough over time</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q8"
+                                            value="c"
+                                        />
+                                        <span
+                                            >Saving requires too much
+                                            effort</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q8"
+                                            value="d"
+                                        />
+                                        <span
+                                            >Saving is riskier than
+                                            investing</span
+                                        >
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q9"
+                                data-correct="[&#34;c&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    9. What is the true purpose of investing?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Adjust for taxes and inflation.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q9"
+                                            value="a"
+                                        />
+                                        <span
+                                            >To maximize nominal returns</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q9"
+                                            value="b"
+                                        />
+                                        <span
+                                            >To beat other investors</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q9"
+                                            value="c"
+                                        />
+                                        <span
+                                            >To grow after-tax purchasing
+                                            power</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q9"
+                                            value="d"
+                                        />
+                                        <span>To eliminate risk</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <article
+                                class="bg-white p-4 rounded-xl shadow-sm"
+                                data-qid="q10"
+                                data-correct="[&#34;c&#34;]"
+                            >
+                                <h3 class="font-medium">
+                                    10. Why is humility important in investing?
+                                </h3>
+                                <p class="text-xs text-slate-500">
+                                    Hint: Think about the role of luck and
+                                    uncertainty.
+                                </p>
+                                <div class="mt-3 space-y-2">
+                                    <label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q10"
+                                            value="a"
+                                        />
+                                        <span
+                                            >It guarantees higher returns</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q10"
+                                            value="b"
+                                        />
+                                        <span
+                                            >It prevents diversification</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q10"
+                                            value="c"
+                                        />
+                                        <span
+                                            >It acknowledges luck and reduces
+                                            overconfidence</span
+                                        > </label
+                                    ><label
+                                        class="flex gap-3 items-center p-2 rounded-lg hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <input
+                                            type="radio"
+                                            name="q10"
+                                            value="d"
+                                        />
+                                        <span>It discourages learning</span>
+                                    </label>
+                                </div>
+                                <div
+                                    class="result mt-2 text-sm font-medium"
+                                ></div>
+                            </article>
+                            <button
+                                type="button"
+                                id="submit-exam"
+                                class="px-4 py-2 rounded-lg bg-indigo-200 font-semibold"
+                            >
+                                Submit Exam
+                            </button>
+                            <div
+                                id="exam-score"
+                                class="text-sm text-slate-600"
+                            ></div>
+                        </form>
+                    </section>
+                    <script>
+                        (() => {
+                            const submitBtn =
+                                document.getElementById("submit-exam");
+                            if (!submitBtn) return;
+
+                            submitBtn.addEventListener("click", () => {
+                                let score = 0;
+                                const questions =
+                                    document.querySelectorAll("[data-qid]");
+
+                                questions.forEach((article) => {
+                                    const correct = JSON.parse(
+                                        article.dataset.correct || "[]",
+                                    );
+                                    const selected = [
+                                        ...article.querySelectorAll(
+                                            "input:checked",
+                                        ),
+                                    ]
+                                        .map((i) => i.value)
+                                        .sort();
+
+                                    const resultEl =
+                                        article.querySelector(".result");
+
+                                    if (
+                                        JSON.stringify(selected) ===
+                                        JSON.stringify(correct)
+                                    ) {
+                                        score++;
+                                        resultEl.textContent = "Correct ✓";
+                                        resultEl.className =
+                                            "result text-emerald-600";
+                                    } else {
+                                        resultEl.textContent = `Incorrect ✕ (Correct: ${correct.join(", ")})`;
+                                        resultEl.className =
+                                            "result text-rose-600";
+                                    }
+                                });
+
+                                document.getElementById(
+                                    "exam-score",
+                                ).textContent =
+                                    `Score: ${score} / ${questions.length}`;
+                            });
+                        })();
+                    </script>
+                </main>
+            </div>
+        </div>
+        <script>
+            (() => {
+                const tabs = document.querySelectorAll(".tab-btn");
+                const panels = document.querySelectorAll(".panel");
+                function showTab(id) {
+                    panels.forEach((p) =>
+                        p.classList.toggle("hidden", p.id !== id),
+                    );
+                    tabs.forEach((t) =>
+                        t.classList.toggle(
+                            "bg-indigo-100",
+                            t.dataset.tab === id,
+                        ),
+                    );
+                }
+                tabs.forEach((tab) =>
+                    tab.addEventListener("click", () =>
+                        showTab(tab.dataset.tab),
+                    ),
+                );
+                showTab("objectives");
+            })();
+        </script>
+    </body>
+</html>
